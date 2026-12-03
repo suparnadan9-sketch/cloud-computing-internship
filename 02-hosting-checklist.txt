@@ -1,0 +1,11 @@
+WEBSITE HOSTING CHECKLIST
+
+1. Prepare HTML, CSS and JavaScript files.
+2. Create a GitHub repository.
+3. Upload the website files.
+4. Open repository Settings.
+5. Select Pages.
+6. Choose the main branch as the deployment source.
+7. Save the settings.
+8. Open the generated website URL.
+9. Verify that the website works correctly.
