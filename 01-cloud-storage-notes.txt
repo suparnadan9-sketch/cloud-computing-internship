@@ -1,0 +1,16 @@
+CLOUD STORAGE NOTES
+
+Cloud storage allows users to save digital data on remote servers.
+Users can access their files through the internet from different devices.
+
+Examples:
+1. Google Drive
+2. Microsoft OneDrive
+3. Dropbox
+4. iCloud
+
+Benefits:
+- Access from anywhere
+- Easy file sharing
+- Data backup
+- Flexible storage capacity
