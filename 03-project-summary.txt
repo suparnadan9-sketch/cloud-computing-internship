@@ -1,0 +1,18 @@
+PROJECT SUMMARY
+
+Project Name: CloudSpace
+
+Objective:
+To create a simple responsive website introducing cloud computing services.
+
+Technologies:
+- HTML
+- CSS
+- GitHub Pages
+
+Main Sections:
+- Cloud Storage
+- Cloud Hosting
+- Scalable Access
+
+The project demonstrates how static websites can be hosted using a cloud-based platform.
