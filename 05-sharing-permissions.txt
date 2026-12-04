@@ -1,0 +1,14 @@
+CLOUD FILE SHARING PERMISSIONS
+
+Owner:
+Can view, edit, share and manage the file.
+
+Editor:
+Can view and make changes to the file.
+
+Viewer:
+Can only view the file.
+
+Recommended Practice:
+Use Viewer permission when sharing documents for reference.
+Avoid giving editing access unless necessary.
