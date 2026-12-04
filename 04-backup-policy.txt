@@ -1,0 +1,11 @@
+BASIC CLOUD BACKUP POLICY
+
+1. Keep important files backed up regularly.
+2. Maintain separate copies of critical documents.
+3. Use secure account passwords.
+4. Enable two-factor authentication.
+5. Check backup files periodically.
+6. Restrict access to sensitive information.
+
+Purpose:
+To reduce the risk of permanent data loss.
