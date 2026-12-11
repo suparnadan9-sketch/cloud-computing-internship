@@ -1,0 +1,15 @@
+flowchart TD
+    A[Customers - Web or Mobile] --> B[Amazon Route 53 - DNS]
+    B --> C[Amazon CloudFront - Content Delivery]
+    C --> D[Application Load Balancer]
+    D --> E[Amazon EC2 - Auto Scaling]
+
+    E --> F[Amazon RDS - Database]
+    E --> G[Amazon S3 - File Storage]
+
+    F --> H[AWS Backup - Database Backups]
+    G --> H
+
+    E --> I[Amazon CloudWatch - Monitoring]
+    F --> I
+    G --> I
