@@ -1,27 +1,37 @@
-# CloudSpace – Cloud Computing Project
 
-## Overview
-CloudSpace is a simple responsive website created to demonstrate cloud computing concepts.
+# Cloud Architecture for an Online Store
 
-## Technologies Used
-- HTML
-- CSS
-- GitHub Pages
+## Project Overview
+This project demonstrates a cloud architecture for a small online store
+with approximately 1,000 visitors per day.
 
-## Features
-- Cloud storage introduction
-- Cloud hosting introduction
-- Scalable cloud resources
-- Responsive layout
+## Cloud Platform
+Amazon Web Services (AWS)
 
-## Deployment
-The website can be hosted using GitHub Pages.
+## Services Used
 
-1. Upload `index.html` and `style.css` to a GitHub repository.
-2. Open Settings.
-3. Select Pages.
-4. Choose the main branch.
-5. Save and open the generated website URL.
+1. Amazon Route 53 – Domain name management.
+2. Amazon CloudFront – Content delivery.
+3. Application Load Balancer – Distributes incoming traffic.
+4. Amazon EC2 – Hosts the web application.
+5. Amazon RDS – Stores customer, product and order information.
+6. Amazon S3 – Stores images and documents.
+7. AWS Backup – Manages backups.
+8. Amazon CloudWatch – Monitors system performance.
+
+## Important Concepts
+
+### Auto Scaling
+Automatically adjusts the number of application servers according to demand.
+
+### Load Balancing
+Distributes incoming requests across available servers.
+
+### Backups
+Maintains copies of important data to support recovery after data loss.
+
+## Architecture
+See `architecture.mmd` for the cloud architecture diagram.
 
 ## Internship
-YuvaIntern Cloud Computing Winter Internship – Week 2
+YuvaIntern Cloud Computing Winter Internship – Week 3
